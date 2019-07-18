@@ -1,7 +1,7 @@
 * [[1st week]] - 2D Game Kit 1
 * [[2nd week]] - 2D Game Kit 2
 * [[3rd week]] - 2D Game Kit 3 / Asset Bundle
-* [[4th week]]
+* [[4th week]] - 2D Game Kit 4
 * [[5th week]]
 * [[6th week]]
 * [[7th week]]
